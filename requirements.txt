@@ -1,0 +1,30 @@
+# Core Framework
+streamlit==1.29.0
+
+# Database
+sqlite3-python==1.0.0
+
+# Data Processing
+pandas==2.1.4
+numpy==1.26.2
+
+# Excel Processing
+openpyxl==3.1.2
+
+# Image Processing
+Pillow==10.1.0
+
+# Date and Time
+python-dateutil==2.8.2
+
+# Charts and Visualization
+altair==5.2.0
+
+# Additional Standard Libraries (usually included in Python)
+# uuid - built-in
+# io - built-in
+# os - built-in
+# re - built-in
+# datetime - built-in
+# zipfile - built-in
+# traceback - built-in
